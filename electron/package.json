@@ -1,0 +1,78 @@
+{
+  "name": "manshoor",
+  "productName": "Manshoor",
+  "version": "0.9.1",
+  "description": "منشور — Config analysis & censorship-circumvention toolkit (offline single-file app)",
+  "author": "SeyedZellollahi <https://github.com/SeyedZellollahi>",
+  "homepage": "https://github.com/SeyedZellollahi/Manshoor",
+  "license": "MIT",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --publish never",
+    "dist:win": "electron-builder --win --publish never",
+    "dist:mac": "electron-builder --mac --publish never",
+    "dist:linux": "electron-builder --linux --publish never"
+  },
+  "devDependencies": {
+    "electron": "33.3.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "app.manshoor.desktop",
+    "productName": "Manshoor",
+    "copyright": "Copyright © 2025-2026 SeyedZellollahi",
+    "asar": true,
+    "compression": "maximum",
+    "electronLanguages": ["en"],
+    "directories": {
+      "output": "dist",
+      "buildResources": "resources"
+    },
+    "files": [
+      "main.js",
+      "app/**/*",
+      "resources/icon.png",
+      "resources/icon.ico"
+    ],
+    "win": {
+      "icon": "resources/icon.ico",
+      "target": [
+        { "target": "nsis", "arch": ["x64", "ia32"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Manshoor"
+    },
+    "mac": {
+      "icon": "resources/icon.png",
+      "category": "public.app-category.utilities",
+      "target": [
+        { "target": "dmg", "arch": ["x64", "arm64"] },
+        { "target": "zip", "arch": ["x64", "arm64"] }
+      ],
+      "darkModeSupport": true
+    },
+    "linux": {
+      "icon": "resources/icon.png",
+      "category": "Network",
+      "desktop": {
+        "Name": "Manshoor",
+        "Comment": "Config analysis & circumvention toolkit",
+        "StartupWMClass": "Manshoor"
+      },
+      "target": [
+        { "target": "AppImage", "arch": ["x64"] },
+        { "target": "deb", "arch": ["x64"] },
+        { "target": "rpm", "arch": ["x64"] }
+      ]
+    }
+  }
+}
