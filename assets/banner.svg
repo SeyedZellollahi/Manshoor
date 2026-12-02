@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Manshoor — Config Analysis &amp; Circumvention Toolkit">
+  <defs>
+    <linearGradient id="bBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10162c"/><stop offset=".5" stop-color="#0b0f1d"/><stop offset="1" stop-color="#070a14"/>
+    </linearGradient>
+    <linearGradient id="bBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".6" stop-color="#ffffff" stop-opacity=".8"/><stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="bEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#9db9ff" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="bGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".26"/><stop offset=".5" stop-color="#a9c4ff" stop-opacity=".1"/><stop offset="1" stop-color="#7ea0ff" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="bAcc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ea8ff"/><stop offset=".5" stop-color="#b46bff"/><stop offset="1" stop-color="#41e0c0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0; 0.5 0; -0.5 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5d5d"/><stop offset="1" stop-color="#ff5d5d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9d4d"/><stop offset="1" stop-color="#ff9d4d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe14d"/><stop offset="1" stop-color="#ffe14d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5dff9d"/><stop offset="1" stop-color="#5dff9d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4dd9ff"/><stop offset="1" stop-color="#4dd9ff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r6" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a8dff"/><stop offset="1" stop-color="#7a8dff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r7" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c86bff"/><stop offset="1" stop-color="#c86bff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="bGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7fb2ff" stop-opacity=".33"/><stop offset="1" stop-color="#7fb2ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob1" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6ea8ff" stop-opacity=".22"/><stop offset="1" stop-color="#6ea8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#b46bff" stop-opacity=".2"/><stop offset="1" stop-color="#b46bff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bSoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="bSoft2" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+    <style>
+      .drift1{animation:d1 16s ease-in-out infinite alternate}
+      .drift2{animation:d2 21s ease-in-out infinite alternate}
+      @keyframes d1{from{transform:translate(-60px,-30px) scale(1)}to{transform:translate(90px,50px) scale(1.15)}}
+      @keyframes d2{from{transform:translate(50px,40px) scale(1.1)}to{transform:translate(-80px,-40px) scale(.95)}}
+      .pulse{animation:pp 5.5s ease-in-out infinite}
+      @keyframes pp{0%,100%{opacity:.75}50%{opacity:1}}
+      .spectrum{animation:sk 7s ease-in-out infinite}
+      @keyframes sk{0%,100%{opacity:.95}50%{opacity:.65}}
+      .spark{animation:sp 4s ease-in-out infinite}
+      .spark.s2{animation-delay:1.3s}.spark.s3{animation-delay:2.6s}.spark.s4{animation-delay:3.4s}
+      @keyframes sp{0%,100%{opacity:.15}50%{opacity:.9}}
+      .chips .i{animation:cin .8s ease both}
+      .chips .c:nth-child(2){animation-delay:.15s}.chips .c:nth-child(3){animation-delay:.3s}
+      .chips .c:nth-child(4){animation-delay:.45s}.chips .c:nth-child(5){animation-delay:.6s}
+      .chips .c:nth-child(6){animation-delay:.75s}.chips .c:nth-child(7){animation-delay:.9s}
+      @keyframes cin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    </style>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1200" height="400" fill="url(#bBg)"/>
+  <g class="drift1"><ellipse cx="880" cy="90" rx="420" ry="230" fill="url(#blob1)"/></g>
+  <g class="drift2"><ellipse cx="300" cy="330" rx="430" ry="240" fill="url(#blob2)"/></g>
+  <!-- subtle grid -->
+  <g stroke="#ffffff" stroke-opacity=".05" stroke-width="1">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200 M0 320 H1200"/>
+    <path d="M150 0 V400 M300 0 V400 M450 0 V400 M600 0 V400 M750 0 V400 M900 0 V400 M1050 0 V400"/>
+  </g>
+
+  <!-- prism scene -->
+  <g transform="translate(80 70) scale(0.5)">
+    <circle class="pulse" cx="256" cy="264" r="240" fill="url(#bGlow)"/>
+    <g class="spectrum">
+      <path d="M300 258 L462 225" stroke="url(#r1)" stroke-width="8" filter="url(#bSoft)"/>
+      <path d="M297 261 L462 251" stroke="url(#r2)" stroke-width="8" filter="url(#bSoft)"/>
+      <path d="M295 266 L462 251" stroke="url(#r3)" stroke-width="8" filter="url(#bSoft)"/>
+      <path d="M295 270 L462 281" stroke="url(#r4)" stroke-width="8" filter="url(#bSoft)"/>
+      <path d="M293 274 L462 311" stroke="url(#r5)" stroke-width="8" filter="url(#bSoft)"/>
+      <path d="M290 277 L462 341" stroke="url(#r6)" stroke-width="8" filter="url(#bSoft)"/>
+      <path d="M287 279 L462 371" stroke="url(#r7)" stroke-width="8" filter="url(#bSoft)"/>
+    </g>
+    <path d="M40 258 L214 258" stroke="url(#bBeam)" stroke-width="12" stroke-linecap="round" filter="url(#bSoft)"/>
+    <path d="M52 258 L212 258" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M256 190 L344 338 L168 338 Z" fill="url(#bGlass)" stroke="url(#bEdge)" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M256 190 L256 338" stroke="#ffffff" stroke-opacity=".28" stroke-width="2"/>
+    <path d="M256 190 L344 338" stroke="#ffffff" stroke-opacity=".5" stroke-width="2.5"/>
+    <path d="M256 190 L168 338" stroke="#cfe0ff" stroke-opacity=".38" stroke-width="2"/>
+    <circle cx="256" cy="212" r="6" fill="#ffffff" opacity=".9" class="spark"/>
+    <circle cx="238" cy="252" r="4" fill="#ffffff" opacity=".55" class="spark s2"/>
+    <circle cx="300" cy="300" r="3.4" fill="#bfe0ff" opacity=".6" class="spark s3"/>
+    <ellipse cx="256" cy="356" rx="118" ry="12" fill="#7fb2ff" opacity=".14" filter="url(#bSoft2)"/>
+  </g>
+
+  <!-- floating sparks on the right half -->
+  <circle cx="700" cy="86" r="2.4" fill="#8fc0ff" class="spark"/>
+  <circle cx="836" cy="150" r="2" fill="#c9a6ff" class="spark s2"/>
+  <circle cx="962" cy="70" r="2.6" fill="#7ee8cf" class="spark s4"/>
+  <circle cx="1088" cy="200" r="2.2" fill="#8fc0ff" class="spark s3"/>
+  <circle cx="762" cy="270" r="2" fill="#c9a6ff" class="spark s4"/>
+
+  <!-- title block -->
+  <g font-family="'Vazirmatn','Segoe UI',Tahoma,sans-serif">
+    <text x="470" y="150" font-size="86" font-weight="800" fill="#eef2ff">منشور</text>
+    <text x="472" y="196" font-size="27" letter-spacing="11" fill="#8fa3cf" font-weight="700">MANSHOOR</text>
+    <rect x="472" y="220" width="330" height="4" rx="2" fill="url(#bAcc)"/>
+    <text x="472" y="258" font-size="21" fill="#b7c1dd">کیت تحلیل کانفیگ و عبور از فیلترینگ</text>
+    <text x="472" y="288" font-size="15" fill="#8791ad" letter-spacing="1">Config Analysis &amp; Censorship-Circumvention Toolkit</text>
+    <text x="472" y="316" font-size="14" fill="#667392" font-style="italic">تک‌فایل · کاملاً آفلاین · PWA · بدون سرور و بدون ثبت اطلاعات</text>
+
+    <!-- protocol chips -->
+    <g font-size="13" font-weight="700">
+      <g class="chips">
+        <g class="c" transform="translate(472 336)"><g class="i"><g><rect width="70" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/><text x="35" y="17.5" fill="#a9b7d8" text-anchor="middle" font-family="'JetBrains Mono','Segoe UI',monospace">VMess</text></g></g></g>
+        <g class="c" transform="translate(550 336)"><g class="i"><g><rect width="66" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/><text x="33" y="17.5" fill="#a9b7d8" text-anchor="middle" font-family="'JetBrains Mono','Segoe UI',monospace">VLESS</text></g></g></g>
+        <g class="c" transform="translate(624 336)"><g class="i"><g><rect width="74" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/><text x="37" y="17.5" fill="#a9b7d8" text-anchor="middle" font-family="'JetBrains Mono','Segoe UI',monospace">Trojan</text></g></g></g>
+        <g class="c" transform="translate(706 336)"><g class="i"><g><rect width="94" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/><text x="47" y="17.5" fill="#a9b7d8" text-anchor="middle" font-family="'JetBrains Mono','Segoe UI',monospace">Hysteria2</text></g></g></g>
+        <g class="c" transform="translate(808 336)"><g class="i"><g><rect width="62" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/><text x="31" y="17.5" fill="#a9b7d8" text-anchor="middle" font-family="'JetBrains Mono','Segoe UI',monospace">TUIC</text></g></g></g>
+        <g class="c" transform="translate(878 336)"><g class="i"><g><rect width="62" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/><text x="31" y="17.5" fill="#a9b7d8" text-anchor="middle" font-family="'JetBrains Mono','Segoe UI',monospace">WireGuard</text></g></g></g>
+        <g class="c" transform="translate(948 336)"><g class="i"><g><rect width="86" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".14"/><text x="43" y="17.5" fill="#a9b7d8" text-anchor="middle" font-family="'JetBrains Mono','Segoe UI',monospace">sing-box</text></g></g></g>
+      </g>
+    </g>
+
+    <!-- version + PWA badges -->
+    <g transform="translate(472 380)">
+      <rect width="78" height="0" fill="none"/>
+    </g>
+    <g transform="translate(940 30)">
+      <rect width="104" height="30" rx="15" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".18"/>
+      <circle cx="20" cy="15" r="5" fill="#41e0c0"/>
+      <text x="62" y="19.5" font-size="13" fill="#c9d4ee" text-anchor="middle" font-weight="700" font-family="'JetBrains Mono','Segoe UI',monospace">v0.9.1</text>
+    </g>
+    <g transform="translate(1056 30)">
+      <rect width="96" height="30" rx="15" fill="#6ea8ff22" stroke="#6ea8ff55"/>
+      <text x="48" y="19.5" font-size="13" fill="#9dc0ff" text-anchor="middle" font-weight="800" font-family="'Vazirmatn','Segoe UI',sans-serif">PWA</text>
+    </g>
+  </g>
+</svg>
