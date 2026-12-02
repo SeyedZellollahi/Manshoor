@@ -1,0 +1,36 @@
+# build outputs & local artifacts
+dist/
+build/
+out/
+release/
+*.apk
+*.aab
+*.AppImage
+*.dmg
+*.exe
+*.msi
+*.deb
+*.rpm
+*.snap
+node_modules/
+electron/app/
+electron/dist/
+
+# signing material — NEVER commit keys
+*.keystore
+*.jks
+*.p12
+*.pfx
+android/keystore/
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
