@@ -1,252 +1,197 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Manshoor banner" width="100%">
+<img src="assets/banner.svg" alt="منشور — Manshoor" width="100%">
 
-# Manshoor — منشور
+# منشور — Manshoor
 
-**Config Analysis & Censorship-Circumvention Toolkit — single-file, offline-first, telemetry-free**
+**کیت تحلیل کانفیگ و عبور از فیلترینگ — تک‌فایل، آفلاین، بی‌سرور**
 
-*کیت تحلیل کانفیگ و عبور از فیلترینگ — تک‌فایل، آفلاین، بی‌سرور*
+*Config Analysis & Censorship-Circumvention Toolkit — single-file, offline-first, telemetry-free*
 
-[![Version](https://img.shields.io/badge/version-v0.9.1-6EA8FF?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/نسخة-v0.9.1-6EA8FF?style=flat-square)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4DE0A2?style=flat-square)](LICENSE)
-[![PWA](https://img.shields.io/badge/PWA-Installable-B46BFF?style=flat-square)](#install-the-app-pwa)
-[![Privacy](https://img.shields.io/badge/Privacy-No%20Telemetry-41E0C0?style=flat-square)](docs/PRIVACY.md)
-[![Tests](https://img.shields.io/badge/Tests-48%2F48-FFC44D?style=flat-square)](test/)
+[![PWA](https://img.shields.io/badge/PWA-Installable-B46BFF?style=flat-square)](#نصب-برنامه-pwa)
+[![Privacy](https://img.shields.io/badge/Privacy-٪20No٪20Telemetry-41E0C0?style=flat-square)](docs/PRIVACY.md)
+[![Tests](https://img.shields.io/badge/Tests-48٪2F48-FFC44D?style=flat-square)](test/)
 
-[مستندات فارسی](README.md) · [Changelog](CHANGELOG.md) · [Privacy](docs/PRIVACY.md) · [Security](SECURITY.md) · [Deploy guide](docs/DEPLOY.md)
+[English README](README.en.md) · [تغییرات](CHANGELOG.md) · [حریم خصوصی](docs/PRIVACY.md) · [گزارش امنیتی](SECURITY.md) · [راهنمای انتشار در GitHub](docs/DEPLOY.md)
 
 </div>
 
 ---
 
-**Manshoor** is a complete toolkit for analyzing, testing, generating and managing
-circumvention configs, built as **one single HTML file**. There is no backend, no
-account, no database and no deployment story to worry about: open the file and
-everything — parsing 20+ protocols, real TCP health checks, the MASQUE generator,
-the QR studio — runs inside your browser, on your device. No data ever leaves your
-machine; there is no telemetry, no analytics and no third-party script anywhere in
-the app.
+**منشور** یک جعبه‌ابزار کامل برای تحلیل، تست، تولید و مدیریت کانفیگ‌های عبور از فیلترینگ است که به‌صورت **یک فایل HTML واحد** ساخته می‌شود. هیچ سرور، حساب کاربری، پایگاه داده یا استقرار پیچیده‌ای در کار نیست: فایل را باز می‌کنید و همه‌چیز — از پارس ۲۰+ پروتکل تا پینگ TCP واقعی، از مولد MASQUE تا سازنده QR — در همان مرورگر و روی همان دستگاه شما اجرا می‌شود. هیچ داده‌ای از دستگاه شما خارج نمی‌شود و هیچ تلمتری، آنالیتیک یا اسکریپت شخص ثالثی در برنامه وجود ندارد.
 
-Beyond the app itself, this repository ships a **complete distribution stack**:
-automatic GitHub Pages deployment as an **installable PWA** (Android, iOS,
-desktop), **native installers for Windows, macOS, Linux and Android** produced by
-one manual GitHub Actions run, and a polished Release whose notes carry a
-per-OS badge-button download table.
+این مخزن علاوه بر خودِ برنامه، یک **استک انتشار کامل** را هم فراهم می‌کند: انتشار خودکار روی GitHub Pages به‌صورت **PWA قابل‌نصب** (اندروید، iOS، دسکتاپ)، ساخت **نصب‌کننده بومی برای ویندوز، مک، لینوکس و اندروید** با یک اجرای دستی از GitHub Actions، و انتشار یک Release مرتب با جدول دکمه‌های دانلود برای هر سیستم‌عامل.
 
-## ✨ Features
+## ✨ ویژگی‌ها
 
-### 🔬 The analyzer (the core)
-- **Full parsers for 20+ protocols**: VMess (WS/gRPC/HTTPUpgrade, Reality, TLS with
-  fingerprint), VLESS, Trojan, Shadowsocks (SIP002 + plugins), ShadowsocksR,
-  Hysteria1, Hysteria2, TUIC v4/v5, Juicity, AnyTLS, WireGuard (URI & INI file),
-  MASQUE, SOCKS5, HTTP(S), NaïveProxy, Snell.
-- **A professional ingest engine** that understands messy real-world input: HTML
-  pages (tag stripping + link harvest), markdown (fenced blocks), CSV tables
-  (quote-aware parser → link → model), free text & logs (harvesting buried links),
-  whole-body or per-line Base64, Clash YAML and sing-box/v2ray JSON — routed by a
-  depth-guarded smart orchestrator.
-- **Three-in-one input card**: a *Text* tab (paste/sample), a *File* tab (drag &
-  drop, multi-file, UTF-8 / UTF-16LE|BE with BOM + null-byte heuristics /
-  windows-1252, up to 12 files × 20 MB, per-file report strip) and a *Web* tab
-  (direct or opt-in relayed subscription fetch).
-- **Live format detection** — a floating badge names the format as you type.
-- **Real health checks**: parallel TCP ping with configurable timeout, DNS test,
-  HTTP HEAD reachability timing, automatic ranking.
-- **IP & geolocation** per server (IPv4/6, country flag, ASN) with a fleet health view.
-- **Result management**: search, protocol/country filters, sorting, bulk select,
-  copy/delete/favorite and **subscription regeneration** from results.
-- **History v2**: pin, search, TXT export, autosave.
+### 🔬 تحلیل‌گر کانفیگ (قلب برنامه)
+- **پارس ۲۰+ پروتکل** به‌صورت کامل: VMess (با هر متادیتا: WS/gRPC/HTTPUpgrade، Reality، TLS با fingerprint)، VLESS، Trojan، Shadowsocks (با موتور SIP002 و افزونه‌ها)، ShadowsocksR، Hysteria1، Hysteria2، TUIC v4/v5، Juicity، AnyTLS، WireGuard (URI و فایل INI)، MASQUE، SOCKS5، HTTP(S)، NaïveProxy، Snell.
+- **موتور ورودی حرفه‌ای (Ingest)** که ورودی‌های واقعی و آشفته را می‌فهمد: صفحه HTML (حذف تگ‌ها + استخراج لینک)، مارک‌داون (بلوک‌های کد)، جدول CSV (پارسر نقل‌قول‌دار → ساخت لینک → پارس)، متن آزاد و لاگ (برداشت لینک‌های مدفون)، Base64 سراسری یا سطری، YAML کلش و JSON سینگ‌باکس/v2ray — همه با مسیردهی هوشمند و محافظ عمق.
+- **ورودی سه‌گانه در یک کارت**: تب «متن» (چسباندن/نمونه)، تب «پرونده» (Drag & Drop چندفایلی با پشتیبانی UTF-8، UTF-16LE/BE با BOM و تشخیص بایت صفر، windows-1252 — تا ۱۲ فایل × ۲۰MB با گزارش خط‌به‌خط) و تب «اینترنت» (دریافت مستقیم یا رله‌ای اشتراک).
+- **تشخیص هوشمند فرمت** لحظه‌ای که ورودی را می‌چسبانید (بج شناور زیر ورودی).
+- **سلامت سنج واقعی**: پینگ TCP موازی با timeout قابل‌تنظیم، تست DNS، دسترسی‌پذیری هدف (HTTP HEAD با زمان‌سنجی)، رتبه‌بندی خودکار.
+- **تشخیص IP و لوکیشن** هر سرور (IPv4/6، کشور با پرچم، ASN) و **نقشه سلامت** جمعی.
+- **مدیریت نتیجه**: جستجو، فیلتر پروتکل/کشور، مرتب‌سازی، انتخاب دسته‌ای، کپی/حذف/علاقه‌مندی، **تولید اشتراک جدید** از نتایج (URI و Base64).
+- **تاریخچه نسخه ۲**: سنجاق، جستجو، خروجی TXT، ذخیره خودکار.
 
-### 📱 Smart QR scanner
-- Live camera via vendored jsQR, image picker, clipboard paste, drag & drop —
-  decoded content feeds the analyzer directly.
+### 📱 اسکنر هوشمند QR
+- دوربین زنده با jsQR (vendored، بدون CDN)، انتخاب تصویر، چسباندن از کلیپ‌بورد و رها کردن فایل — نتیجه مستقیم به موتور تحلیل می‌رود.
 
-### 🖼 QR & barcode studio
-- QR with error-correction levels and custom colors; **Code128 / Code39** barcodes
-  rendered as crisp vector SVG with a preview strip.
+### 🖼 استودیو QR و بارکد
+- ساخت QR با سطوح اصلاح خطا و رنگ سفارشی؛ **بارکد Code128 و Code39** با خروجی SVG برداری و نوار پیش‌نمایش.
 
-### 🛠 Generators & crypto tools
-- **MASQUE generator** (X25519 identity, TUIC parameters) and **Reality generator**
-  (X25519 keys, short-id, target SNI) with one-click copy.
-- Base64/URL codecs, UUID tool, secure passphrase generator.
+### 🛠 مولدها و ابزارهای رمزنگاری
+- **مولد MASQUE** (هویت‌ساز با کلید X25519، پارامترهای TUIC) و **مولد Reality** (کلید X25519، short-id، SNI هدف) — با کپی یک‌کلیکی.
+- رمزگشا/کدگذار Base64 و URL، ابزار uuid، مولد عبارت امن.
 
-### 📡 Network page
-- Multi-target ping, DNS (DoH/manual) checks, live latency profile, color-coded report.
+### 📡 صفحه شبکه
+- پینگ چند هدف هم‌زمان، بررسی DNS (DoH/دستی)، پروفایل تأخیر زنده، گزارش وضعیت با رنگ‌بندی.
 
-### 🎨 Deep UI personalization
-The settings panel (gear button next to the language switch) offers:
-
-| Section | Options |
+### 🎨 شخصی‌سازی کامل رابط کاربری
+پنل تنظیمات (دکمه چرخ‌دنده کنار تغییر زبان در هدر) با:
+| بخش | گزینه‌ها |
 |:---|:---|
-| Theme | Dark · Light · **System-follow** |
-| Accent color | 8 curated presets + **custom color** with an auto-derived gradient partner |
-| UI font | Vazirmatn · System · Monospace |
-| Font size | 90 % – 115 % scale |
-| Density | Cozy · Compact · Tighter |
-| Corner radius | 4 – 30 px (three harmonized levels) |
-| Glass blur | 0 – 30 px |
-| Effects | Animated aurora background · animations on/off |
+| پوسته | تیره · روشن · **سیستم** (دنبال‌کردن OS) |
+| رنگ تأکیدی | ۸ پریست هماهنگ + **رنگ دلخواه** با تولید خودکار رنگ هم‌گرادیان |
+| فونت | وزیرمتن · سیستم · Monospace |
+| اندازه فونت | مقیاس ۹۰٪ تا ۱۱۵٪ |
+| تراکم | راحت · فشرده · فشرده‌تر |
+| گردی گوشه‌ها | ۴ تا ۳۰ پیکسل (سه سطح هماهنگ) |
+| بلور شیشه | ۰ تا ۳۰ پیکسل |
+| جلوه‌ها | پس‌زمینه متحرک (Aurora) · انیمیشن‌ها |
 
-Everything is **auto-saved** and applied **before first paint** by a pre-paint
-`<head>` script — you never see a theme flash on load.
+همه تنظیمات **خودکار ذخیره** می‌شوند و به‌کمک اسکریپت pre-paint در `<head>`، **قبل از اولین رندر** اعمال می‌گردند — هیچ فلش رنگی در بارگذاری نمی‌بینید.
 
-### 🌐 Bilingual
-Persian and English with one click; full RTL/LTR handling and a CDN webfont with
-a safe fallback stack.
+### 🌐 دوزبانه
+فارسی و انگلیسی با یک کلیک (دکمه `EN/فا` در هدر)؛ RTL/LTR کامل، فونت وب Vazirmatn با fallback ایمن.
 
-## 📲 Install the app (PWA)
+## 📲 نصب برنامه (PWA)
 
-Manshoor is a **full PWA**: `manifest.webmanifest`, a service worker using
-network-first for the document and stale-while-revalidate for assets, versioned
-caches and old-generation sweeping. After the first visit the app boots **fully
-offline**.
+منشور یک **PWA کامل** است: `manifest.webmanifest`، Service Worker با استراتژی network-first برای سند اصلی و stale-while-revalidate برای assets، کش نسخه‌دار و پاکسازی نسل‌های قدیمی. یعنی پس از اولین بازدید، برنامه **کاملاً آفلاین** بالا می‌آید.
 
-The header shows an **Install App** button with the right behavior per platform:
+دکمه **Install App** در هدر برنامه دیده می‌شود و روی هر پلتفرم رفتار درست را دارد:
 
-| Platform | Install App behavior |
+| پلتفرم | رفتار دکمه Install App |
 |:---|:---|
-| 🤖 **Android** (Chrome/Edge) | Native browser dialog → app installs to the launcher and runs standalone |
-| 🍎 **iOS / iPadOS** (Safari) | A beautiful 3-step **Add to Home Screen** guide opens (numbered, bilingual) |
-| 🪟🖥 **Windows / macOS / Linux** (Chromium) | Native browser install in one click (desktop shortcut / app menu) |
-| ✅ **Inside the installed app** | The button is **hidden** — the app knows it is already installed (standalone detection + persisted flag) |
+| 🤖 **Android** (Chrome/Edge/Firefox+) | دیالوگ بومی مرورگر باز می‌شود؛ با تأیید، آیکون در لانچر نصب و برنامه مستقل اجرا می‌شود |
+| 🍎 **iOS / iPadOS** (Safari) | پنجره راهنمای زیبای سه‌مرحله‌ای «Add to Home Screen» باز می‌شود (مرحله‌ها با شماره و توضیح فارسی) |
+| 🪟🖥 **Windows / macOS / Linux** (Chromium) | نصب بومی مرورگر (میانبر دسکتاپ/منوی برنامه) در یک کلیک |
+| ✅ **داخل برنامه نصب‌شده** | دکمه دیگر **نمایش داده نمی‌شود** — برنامه می‌داند که نصب انجام شده و کاربر در محیط standalone است |
 
-**iOS step-by-step** (also shown inside the app):
-1. Tap the **Share** button in Safari's bottom toolbar (square with an up arrow).
-2. Choose **Add to Home Screen** in the popup list.
-3. Tap **Add** — the Manshoor icon lands on your home screen and runs full-screen,
-   independent of the browser.
+**راهنمای iOS قدم‌به‌قدم** (همین را برنامه هم داخل پنجره نشان می‌دهد):
+1. در نوار پایین Safari، دکمه **اشتراک‌گذاری** (مربع با فلش رو به بالا) را بزنید.
+2. در فهرست بازشو، **Add to Home Screen** را انتخاب کنید.
+3. **Add** را بزنید — آیکون منشور به صفحه اصلی اضافه می‌شود و برنامه تمام‌صفحه و مستقل از مرورگر اجرا می‌شود.
 
-The app icon is delivered as **SVG** on modern iOS (Safari 26+) and as a PNG
-180×180 fallback elsewhere; Android gets a generated **maskable** icon (80 % safe
-zone) for adaptive launchers.
+آیکون برنامه در iOS مدرن (Safari 26+ / iOS 26+) به‌صورت **SVG** و در نسخه‌های قدیمی‌تر به‌صورت PNG 180×180 ارائه می‌شود؛ هر دو در مخزن موجود است. برای اندروید، نسخه **maskable** (ناحیه امن ۸۰٪) تولید شده تا آیکون تطبیقی بی‌برش و کامل باشد.
 
-> 💡 After installation on any platform the `pwaInstalled` flag is persisted —
-> reopening the URL in a browser will never nag you with a duplicate install button.
+> 💡 پس از نصب در هر پلتفرم، فلگ `pwaInstalled` ذخیره می‌شود؛ حتی اگر دوباره همان نشانی را در مرورگر باز کنید، دکمه Install تکراری نخواهید دید.
 
-## 🚀 Quick start
+## 🚀 شروع سریع
 
-1. Open the app (Pages, the raw `Manshoor.html`, or the installed app).
-2. In the **Analysis input** card pick one of three tabs:
-   - **Text** — paste a config link, a Base64 subscription, Clash/sing-box output,
-     or any mixture; the smart badge guesses the format.
-   - **File** — drag & drop one or many text files (CSV, HTML share pages,
-     `.txt` in any encoding…).
-   - **Web** — give a subscription URL and hit *Fetch & analyze* (relay is opt-in).
-3. Press **Analyze** — overview stats, the health table and the config list fill in.
-4. Use the bottom dock for **Network / Tools / Generator / Subscription** — every
-   page is independent and fully offline.
+1. برنامه را باز کنید (Pages، یا فایل `Manshoor.html`، یا اپ نصب‌شده).
+2. در کارت **ورودی تحلیل** یکی از سه تب را انتخاب کنید:
+   - **متن** — لینک کانفیگ، اشتراک Base64، خروجی کلش/سینگ‌باکس یا هر ترکیبی را بچسبانید؛ بج هوشمند فرمت را حدس می‌زند.
+   - **پرونده** — یک یا چند فایل متنی را بکشید و رها کنید (CSV، HTML صفحه‌ی اشتراک، `.txt` با هر انکودینگ…).
+   - **اینترنت** — نشانی اشتراک را بدهید و «دریافت و تحلیل» را بزنید (رله فقط با رضایت شما).
+3. **تحلیل کن** — نتیجه در کارت نمای کلی، جدول سلامت و لیست کانفیگ‌ها ظاهر می‌شود.
+4. از نوار پایین به **شبکه/ابزارها/مولد/اشتراک** بروید؛ هر صفحه مستقل است و همه‌چیز آفلاین کار می‌کند.
 
-### Supported input formats
+### فرمت‌های ورودی پشتیبانی‌شده
 
-| Input | Detection | Result |
+| ورودی | شناسایی | نتیجه |
 |:---|:---|:---|
-| URI lines (`vmess://`…) | line-wise, junk-tolerant | full protocol models |
-| Base64 subscription | whole-body or per-line | decode → re-analyze |
-| Clash YAML | `proxies:` key | full field parse |
-| sing-box / v2ray JSON | structure sniffing | outbounds / configs |
-| WireGuard `.conf` | `[Interface]` | complete WG model |
-| CSV table | known header names | row → link → model |
-| HTML page | tag sniffing | strip + link harvest |
-| Markdown | fenced code blocks | extraction & analysis |
-| Free text / logs | URI pattern scan | buried-link harvest |
-| Encodings | BOM + heuristics | UTF-8 / UTF-16LE|BE / windows-1252 |
+| URI lines (vmess:// …) | خط‌به‌خط، تحمل خطوط خراب | مدل‌های کامل پروتکل |
+| Base64 subscription | سراسری یا سطری | decode → تحلیل مجدد |
+| Clash YAML | `proxies:` | پارس کامل فیلدها |
+| sing-box / v2ray JSON | ساختار | outbounds/configs |
+| WireGuard `.conf` | `[Interface]` | مدل کامل WG |
+| CSV جدول | سرستون‌های شناخته‌شده | سطر → لینک → مدل |
+| صفحه HTML | تشخیص تگ‌ها | حذف تگ‌ها + استخراج لینک |
+| مارک‌داون | بلوک‌های کد | استخراج و تحلیل |
+| متن آزاد/لاگ | الگوی اسکن URI | برداشت لینک‌های مدفون |
+| انکودینگ‌ها | BOM + هیوریستیک | UTF-8 / UTF-16LE/BE / windows-1252 |
 
-## 📦 Native installers
+## 📦 نصب‌کننده‌های بومی — Native installers
 
-Ready-made packages ship under [Releases](https://github.com/SeyedZellollahi/Manshoor/releases):
+برای هر سیستم‌عامل، بسته نصبی آماده در بخش [Releases](https://github.com/SeyedZellollahi/Manshoor/releases) منتشر می‌شود:
 
-| OS | Package | Technology |
+| سیستم‌عامل | بسته | فناوری |
 |:---|:---|:---|
 | 🤖 Android | `Manshoor-vX-android.apk` | Trusted Web Activity (Bubblewrap) |
 | 🪟 Windows | `…-setup.exe` + `…-portable.exe` | Electron 33 + NSIS |
 | 🍎 macOS | `…-macos.dmg` + `…-macos.zip` | Electron 33 (arm64 + x64) |
 | 🐧 Linux | `…-linux.AppImage` + `.deb` + `.rpm` | Electron 33 |
 
-**One manual build**: *Actions → 🚀 Build installers & release → Run workflow* →
-type a version (e.g. `v0.9.1`). Four jobs build in parallel and a release job
-publishes a single polished Release with a **badge-button download table** per
-file. Full details in [docs/BUILD.md](docs/BUILD.md); publishing walkthrough in [docs/DEPLOY.md](docs/DEPLOY.md).
+**ساخت با یک اجرای دستی**: تب **Actions → 🚀 Build installers & release → Run workflow** → نسخه (مثلاً `v0.9.1`) را وارد کنید. چهار job موازی می‌سازند و job پایانی یک Release کامل با **جدول دکمه‌های دانلود** برای هر فایل منتشر می‌کند. جزئیات کامل در [docs/BUILD.md](docs/BUILD.md) و گام‌های انتشار مخزن در [docs/DEPLOY.md](docs/DEPLOY.md).
 
-## 🧑‍💻 Development
+## 🧑‍💻 توسعه
 
 ```bash
-bash assemble.sh            # build the single file from parts/
-node test/run_tests.js      # 48 checks incl. bit-exact QR & Code128 references
-python3 -m http.server 8090 # preview at http://localhost:8090/Manshoor.html
+bash assemble.sh            # ساخت تک‌فایل از parts/
+node test/run_tests.js      # ۴۸ آزمون (شامل مرجع bit-exact QR و Code128)
+python3 -m http.server 8090 # پیش‌نمایش http://localhost:8090/Manshoor.html
 ```
 
-Sources are modular; the assembled single file is what actually runs:
+سورس ماژولار است و تک‌فایل خروجی همان است که اجرا می‌شود:
 
 ```
 parts/
-├── p00_head.html      <head> + the whole design system (CSS)
-├── p02_body.html      markup of every page & modal
-├── j00_core.js        i18n, storage, utilities, branding
-├── j01_icons.js       inline SVG icon set
+├── p00_head.html      <head> + کل سیستم طراحی (CSS)
+├── p02_body.html      مارکاپ همه صفحه‌ها و مودال‌ها
+├── j00_core.js        i18n، Storage، ابزارها، برند
+├── j01_icons.js       آیکون‌های SVG داخلی
 ├── j01_x25519.js      X25519/Reality crypto
-├── j02_qr.js j03_barcode.js   QR/barcode studios
-├── j04_protocols.js   protocol parsers + the ingest engine
-├── j05_yaml.js        lightweight YAML parser
-├── j06_serialize.js   URI/YAML/JSON/Base64 serializers
-├── j07_audit.js       health & ranking engine
-├── j08_net.js         TCP ping / DNS
+├── j02_qr.js j03_barcode.js   استودیو QR/بارکد
+├── j04_protocols.js   پارسرها + موتور ingest
+├── j05_yaml.js        پارسر YAML سبک
+├── j06_serialize.js   خروجی URI/YAML/JSON/Base64
+├── j07_audit.js       موتور سلامت و رتبه‌بندی
+├── j08_net.js         TCP ping/DNS
 ├── j09_generators.js  MASQUE/Reality generators
-├── j10…j15            analyzer/network/tools/generator/subscription UI
-├── j17_ui_settings.js UI-personalization panel
-└── j18_pwa.js         PWA install engine + service worker registration
+├── j10…j15            UI تحلیلگر/شبکه/ابزارها/مولد/اشتراک
+├── j17_ui_settings.js پنل شخصی‌سازی UI
+└── j18_pwa.js         موتور نصب PWA + Service Worker
 ```
 
-Contribution rules, code style and architecture constraints live in
-[CONTRIBUTING.md](CONTRIBUTING.md) — the headline ones: the output stays a
-single file, no new runtime dependencies, and every user-facing string must
-exist in both i18n dictionaries.
+قواعد مشارکت، سبک کد و محدودیت‌های معماری در [CONTRIBUTING.md](CONTRIBUTING.md) توضیح داده شده است — مهم‌ترین‌شان: خروجی همیشه تک‌فایل می‌ماند، هیچ وابستگی اجرایی جدید اضافه نمی‌شود، و هر رشته کاربر-مخاطب باید در هر دو دیکشنری i18n بیاید.
 
-## 🗂 Repository layout
+## 🗂 ساختار مخزن
 
 ```
-Manshoor.html            ← the app (single file — open or deploy directly)
-manifest.webmanifest     ← PWA manifest
-sw.js                    ← offline service worker
-icons/                   ← SVG any/maskable/apple-touch + full PNG/ICO set
-assets/                  ← logo + animated banner (README & releases)
-electron/                ← desktop shell (win/mac/linux)
+Manshoor.html            ← خودِ برنامه (تک‌فایل، مستقیم اجرا شود)
+manifest.webmanifest     ← مانیفست PWA
+sw.js                    ← Service Worker آفلاین
+icons/                   ← SVG any/maskable/apple-touch + PNG/ICO کامل
+assets/                  ← لوگو + بنر متحرک (برای README و Release)
+electron/                ← پوسته دسکتاپ (win/mac/linux)
 scripts/                 ← build-android.sh · prepare-electron.sh · gen-release-notes.js
-.github/workflows/       ← pages.yml (PWA deploy) · release.yml (installer factory)
+.github/workflows/       ← pages.yml (انتشار PWA) · release.yml (کارخانه نصب‌کننده)
 docs/                    ← DEPLOY.md · BUILD.md · PRIVACY.md
-test/                    ← 48 checks with vendored references
+test/                    ← ۴۸ آزمون با مراجع vendored
 LICENSE · CHANGELOG.md · SECURITY.md · CONTRIBUTING.md
 ```
 
-## ❓ FAQ
+## ❓ سوالات متداول
 
-**Does it work without internet?** Yes — only the webfont comes from a CDN, and
-its absence degrades gracefully to the fallback font stack. An installed PWA
-always boots offline after the first visit.
+**آیا بدون اینترنت کار می‌کند؟** بله؛ فقط فونت وب از CDN می‌آید و نبود آن، برنامه را با فونت جایگزین کامل نگه می‌دارد. PWA نصب‌شده پس از اولین بار همیشه آفلاین بالا می‌آید.
 
-**Where does my data go?** Nowhere. Analysis, history and settings live in this
-origin's `localStorage`; the service worker caches same-origin assets only. See
-[docs/PRIVACY.md](docs/PRIVACY.md).
+**داده‌هایم کجا می‌رود؟** هیچ‌جا. تحلیل، تاریخچه و تنظیمات در `localStorage` همین origin است؛ حتی Service Worker فقط assetهای همان‌جا را کش می‌کند. جزئیات در [docs/PRIVACY.md](docs/PRIVACY.md).
 
-**Why does iOS open a guide instead of installing?** iOS ships no web-install
-API; Add to Home Screen is the standard route, so Manshoor builds a visual guide
-for it. After that, behavior and icon are identical to a native app.
+**چرا روی iOS «نصب» دکمه‌ای پنجره باز می‌کند؟** iOS هیچ API نصب وب ندارد؛ استاندارد صنعتی همان Add to Home Screen است و برنامه برایش راهنمای بصری می‌سازد. پس از نصب، رفتار و آیکون دقیقاً مثل اپ است.
 
-**Desktop app vs PWA?** The same single file wrapped in a native shell: an
-independent window, a system icon, no browser chrome. Auto-updates and any
-external communication are explicitly disabled.
+**اپ ویندوز/مک/لینوکس چه تفاوتی با PWA دارد؟** همان فایل، با پوسته بومی: پنجره مستقل، آیکون در سیستم، بدون نوار مرورگر. هیچ به‌روزرسانی خودکار یا ارتباط خارجی‌ای ندارد (صریحاً غیرفعال است).
 
-**How do I use Releases?** [Releases](https://github.com/SeyedZellollahi/Manshoor/releases)
-→ pick a version → hit your OS badge in the download table.
+**چطور از Releases استفاده کنم؟** [Releases](https://github.com/SeyedZellollahi/Manshoor/releases) → نسخه موردنظر → در جدول دانلود، دکمه سیستم‌عامل خود را بزنید.
 
-## 🤝 Contributing & support
+## 🤝 مشارکت و پشتیبانی
 
-Bugs and ideas → [Issues](https://github.com/SeyedZellollahi/Manshoor/issues);
-security matters → [SECURITY.md](SECURITY.md); builds and tests →
-[CONTRIBUTING.md](CONTRIBUTING.md) and [docs/BUILD.md](docs/BUILD.md).
+باگ یا پیشنهاد دارید؟ [Issues](https://github.com/SeyedZellollahi/Manshoor/issues) — برای مسائل امنیتی [SECURITY.md](SECURITY.md). برای ساخت‌ها و تست‌ها [CONTRIBUTING.md](CONTRIBUTING.md) و [docs/BUILD.md](docs/BUILD.md) را ببینید.
 
 <div align="center">
 
-Built with ♥ by **[SeyedZellollahi](https://github.com/SeyedZellollahi)** — released under [MIT](LICENSE).
+ساخته‌شده با ♥ توسط **[SeyedZellollahi](https://github.com/SeyedZellollahi)** — با [MIT](LICENSE) منتشر می‌شود.
 
 </div>

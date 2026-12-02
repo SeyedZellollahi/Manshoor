@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Manshoor — Prism logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151a2e"/>
+      <stop offset=".55" stop-color="#0b0f1d"/>
+      <stop offset="1" stop-color="#070a14"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset=".45" stop-color="#a9c4ff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#7ea0ff" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#9db9ff" stop-opacity=".35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7fb2ff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#7fb2ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5d5d"/><stop offset="1" stop-color="#ff5d5d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9d4d"/><stop offset="1" stop-color="#ff9d4d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe14d"/><stop offset="1" stop-color="#ffe14d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5dff9d"/><stop offset="1" stop-color="#5dff9d" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4dd9ff"/><stop offset="1" stop-color="#4dd9ff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r6" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d8bff"/><stop offset="1" stop-color="#5d8bff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r7" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b96bff"/><stop offset="1" stop-color="#b96bff" stop-opacity="0"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- App tile -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="#ffffff" stroke-opacity=".10" stroke-width="2"/>
+  <rect x="24" y="24" width="464" height="232" rx="104" fill="#ffffff" opacity=".045"/>
+  <ellipse cx="256" cy="290" rx="210" ry="170" fill="url(#glow)"/>
+
+  <!-- dispersed spectrum (behind prism) -->
+  <g filter="url(#soft2)" opacity=".8">
+    <path d="M292 258 L470 186 L470 196 Z" fill="#ff5d5d" opacity=".5"/>
+    <path d="M296 262 L470 216 L470 226 Z" fill="#ff9d4d" opacity=".5"/>
+    <path d="M298 266 L470 246 L470 256 Z" fill="#ffe14d" opacity=".5"/>
+    <path d="M298 270 L470 276 L470 286 Z" fill="#5dff9d" opacity=".5"/>
+    <path d="M296 274 L470 306 L470 316 Z" fill="#4dd9ff" opacity=".5"/>
+    <path d="M292 276 L470 336 L470 346 Z" fill="#5d8bff" opacity=".5"/>
+    <path d="M288 278 L470 366 L470 376 Z" fill="#b96bff" opacity=".5"/>
+  </g>
+  <g stroke-linecap="round" opacity=".95">
+    <path d="M290 258 L462 190" stroke="url(#r1)" stroke-width="7" filter="url(#soft)"/>
+    <path d="M293 262 L462 221" stroke="url(#r2)" stroke-width="7" filter="url(#soft)"/>
+    <path d="M295 266 L462 251" stroke="url(#r3)" stroke-width="7" filter="url(#soft)"/>
+    <path d="M295 270 L462 281" stroke="url(#r4)" stroke-width="7" filter="url(#soft)"/>
+    <path d="M293 274 L462 311" stroke="url(#r5)" stroke-width="7" filter="url(#soft)"/>
+    <path d="M290 277 L462 341" stroke="url(#r6)" stroke-width="7" filter="url(#soft)"/>
+    <path d="M287 279 L462 371" stroke="url(#r7)" stroke-width="7" filter="url(#soft)"/>
+  </g>
+
+  <!-- incoming beam -->
+  <path d="M40 258 L214 258" stroke="url(#beam)" stroke-width="11" stroke-linecap="round" filter="url(#soft)"/>
+  <path d="M52 258 L212 258" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- glass prism -->
+  <path d="M256 190 L344 338 L168 338 Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M256 190 L256 338" stroke="#ffffff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M256 190 L344 338" stroke="#ffffff" stroke-opacity=".5" stroke-width="2.5"/>
+  <path d="M256 190 L168 338" stroke="#cfe0ff" stroke-opacity=".38" stroke-width="2"/>
+  <path d="M236 246 L312 326" stroke="#ffffff" stroke-opacity=".22" stroke-width="7" stroke-linecap="round" filter="url(#soft)"/>
+  <circle cx="256" cy="212" r="5" fill="#ffffff" opacity=".9"/>
+  <circle cx="238" cy="252" r="3.2" fill="#ffffff" opacity=".55"/>
+  <circle cx="300" cy="300" r="2.6" fill="#bfe0ff" opacity=".6"/>
+
+  <!-- base reflection -->
+  <ellipse cx="256" cy="356" rx="118" ry="12" fill="#7fb2ff" opacity=".12" filter="url(#soft2)"/>
+</svg>
