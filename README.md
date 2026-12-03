@@ -7,6 +7,8 @@
 **کیت تحلیل کانفیگ و عبور از فیلترینگ — تک‌فایل، آفلاین، بی‌سرور**
 
 *Config Analysis & Censorship-Circumvention Toolkit — single-file, offline-first, telemetry-free*
+---
+### PWA Link (Install): https://seyedzellollahi.github.io/Manshoor/
 
 [![Version](https://img.shields.io/badge/نسخة-v0.9.1-6EA8FF?style=flat-square)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4DE0A2?style=flat-square)](LICENSE)
